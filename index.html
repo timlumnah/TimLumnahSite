@@ -309,8 +309,9 @@
       padding: .35rem .8rem; border-radius: 999px;
       white-space: nowrap; height: fit-content;
     }
-    .status.progress { background: rgba(34, 211, 238, .12); color: var(--cyan); border: 1px solid rgba(34, 211, 238, .5); }
-    .status.done { background: rgba(255, 255, 255, .06); color: var(--muted); border: 1px solid var(--line); }
+    .status.done { background: rgba(34, 211, 238, .12); color: var(--cyan); border: 1px solid rgba(34, 211, 238, .5); }
+    .status.progress { background: rgba(255, 255, 255, .06); color: var(--muted); border: 1px solid var(--line); }
+    .status.ongoing { background: rgba(59, 130, 246, .14); color: #93c5fd; border: 1px solid rgba(59, 130, 246, .5); }
     a.dossier-item { text-decoration: none; color: inherit; transition: border-color .15s ease; }
     a.dossier-item:hover { border-color: var(--cyan); }
     @media (max-width: 560px) { .dossier-item { grid-template-columns: 1fr; } }
@@ -397,7 +398,15 @@
         <div class="hero-meta-row">
           <span class="hero-meta-label">Stack</span>
           <span class="tags">
-            <span class="tag">Python</span><span class="tag">C++</span><span class="tag">FastAPI</span><span class="tag">React</span><span class="tag">AWS</span><span class="tag">SQL</span><span class="tag">LLM Agents</span><span class="tag">Playwright</span><span class="tag">SQLite</span>
+            <span class="tag">Python</span>
+            <span class="tag">FastAPI</span>
+            <span class="tag">LLM Agents</span>
+            <span class="tag">RAG</span>
+            <span class="tag">Evals</span>
+            <span class="tag">SQL</span>
+            <span class="tag">REST APIs</span>
+            <span class="tag">Linux</span>
+            <span class="tag">LoRa / SFT</span>
           </span>
         </div>
       </div>
@@ -495,17 +504,8 @@
             <p>Planted and paraphrased prompt injections scored across four models, with a regex filter and a guard model each measured against them. Hardening cuts detectable injections to 0/25 obeyed; the guard takes evasive ones from 12/15 to 0/15 (llama-8b). The misses are published.</p>
             <div class="tags"><span class="tag">Prompt Injection</span><span class="tag">LLM Evals</span><span class="tag">Guardrails</span></div>
           </div>
-          <span class="status progress">Shipped</span>
+          <span class="status done">Shipped</span>
         </a>
-        <div class="dossier-item">
-          <div>
-            <p class="org">Hack The Box Academy</p>
-            <h3>Certified Penetration Testing Specialist (CPTS)</h3>
-            <p>Full-path certification covering enumeration, web application attacks, Active Directory compromise, and privilege escalation across Windows and Linux targets.</p>
-            <div class="tags"><span class="tag">Active Directory</span><span class="tag">Web Attacks</span><span class="tag">Privilege Escalation</span></div>
-          </div>
-          <span class="status progress">In Progress</span>
-        </div>
         <div class="dossier-item">
           <div>
             <p class="org">Harvard Extension School</p>
@@ -522,7 +522,16 @@
             <p>Compromised Windows Active Directory domain controllers and Linux hosts using Kerberoasting, AS-REP roasting, and OSINT-driven credential discovery, every technique logged with a documented evidence chain.</p>
             <div class="tags"><span class="tag">Kerberoasting</span><span class="tag">AS-REP Roasting</span><span class="tag">Lateral Movement</span></div>
           </div>
-          <span class="status done">Ongoing</span>
+          <span class="status ongoing">Ongoing</span>
+        </div>
+        <div class="dossier-item">
+          <div>
+            <p class="org">Hack The Box Academy</p>
+            <h3>Certified Penetration Testing Specialist (CPTS)</h3>
+            <p>Full-path certification covering enumeration, web application attacks, Active Directory compromise, and privilege escalation across Windows and Linux targets.</p>
+            <div class="tags"><span class="tag">Active Directory</span><span class="tag">Web Attacks</span><span class="tag">Privilege Escalation</span></div>
+          </div>
+          <span class="status progress">In Progress</span>
         </div>
         <div class="dossier-item">
           <div>
