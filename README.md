@@ -17,7 +17,7 @@ never actually applies. That's expected, not a bug.
 One page, five sections:
 
 - **Hero** — name, "AI Automation & Agent Developer · Cybersecurity" kicker (mirrors the LinkedIn headline), positioning line, three headline numbers, education/stack summary
-- **Now** — short framing statement on where things stand currently
+- **Now** — short framing statement on where things stand currently: brokerage years, HES coursework, the three public AI projects, CPTS in progress with a longer-term aim at banks, credit unions and other financial organizations, plus the independent consulting practice (automation, internal tools, LLM pipelines; LoRA fine-tuning for Quantum Skynet AI in Meta's Llama Startup Program, first cohort). Quantum Skynet is named with no title on purpose: the resume folds it into the consulting entry, so keep it as "consulting" here too and do not add CTO/board/equity wording
 - **Build** — Open Otto, Context Wrangler, Test Phoenix, Otto Operator,
   Midi Repinator
 - **Security** — AI security first (open_otto prompt-injection evals), then HTB Academy
